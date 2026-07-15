@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ASUS Fan Control
+Name[id]=ASUS Kontrol Kipas
+Comment=Control fan speed on ASUS TUF laptops (Linux)
+Comment[id]=Kontrol kecepatan kipas laptop ASUS TUF di Linux
+Exec=python3 /home/brianatmokoo/Documents/Fan Controll/main.py
+Icon=preferences-system-power
+Terminal=false
+Categories=System;HardwareSettings;
+Keywords=fan;cooling;asus;tuf;temperature;suhu;kipas;
+StartupNotify=true
+StartupWMClass=asus-fan-control

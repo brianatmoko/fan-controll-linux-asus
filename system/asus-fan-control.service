@@ -1,0 +1,14 @@
+[Unit]
+Description=ASUS TUF Fan Control Daemon (Auto Curve)
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 %h/.local/share/asus-fan-control/daemon.py
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=graphical-session.target

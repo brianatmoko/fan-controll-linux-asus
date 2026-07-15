@@ -1,0 +1,9 @@
+/* Polkit rule: allow user to write ASUS thermal policy without password prompt */
+polkit.addRule(function(action, subject) {
+    if (action.id == "org.freedesktop.policykit.exec" &&
+        action.lookup("program") == "/usr/bin/tee" &&
+        action.lookup("command_line").indexOf("throttle_thermal_policy") != -1 &&
+        subject.isInGroup("sudo")) {
+        return polkit.Result.YES;
+    }
+});
